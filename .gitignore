@@ -1,0 +1,15 @@
+# Local datasets (large); document download paths in README instead.
+Data/
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+src/model.h5
+src/model.weights.h5
+src/plot.png
+src/eval_confusion_matrix.png
+src/emoji_cache/
+src/data/
+src/staging/
